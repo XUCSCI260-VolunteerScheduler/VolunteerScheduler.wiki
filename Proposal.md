@@ -7,24 +7,18 @@ service to the volunteer groups who want to schedule events by allowing them to 
 recommendations on time based on students schedules.
 
 Main Goals:
-● Build a central calendar for volunteer events and meetup times for groups.
-
-○ This is the most achievable of goals
-
-● Allow students to enter interests and get a list of recommended groups and events
+* Build a central calendar for volunteer events and meetup times for groups.
+* This is the most achievable of goals
+* Allow students to enter interests and get a list of recommended groups and events
 based on their interests and schedules.
-
-○ The achievable goal here is to have the student enter what times they are
+* The achievable goal here is to have the student enter what times they are
 available and receive a list based on that (this could also be a secondary option
 regardless)
-
-○ The more ambitious goal would be to get this to communicate with xaviers
+* The more ambitious goal would be to get this to communicate with xaviers
 database to access their schedule and recommend based on that.
-
-● Allow volunteer groups to receive recommended times for events based on student
+* Allow volunteer groups to receive recommended times for events based on student
 schedules
-
-○ The easily achievable goal would be to do this with just the schedules of all
+* The easily achievable goal would be to do this with just the schedules of all
 students, but optimally we would only use students with interests relevant to the
 group
 
