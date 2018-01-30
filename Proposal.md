@@ -1,4 +1,5 @@
 **Summary:**
+
 (for the students who don't want to read the whole description paragraph)
 This project is about building either a web page which will allow people with an interest in
 volunteering to view events as well as normal meetup times and that can recommend
