@@ -1,4 +1,4 @@
-Summary:
+**Summary:**
 (for the students who don't want to read the whole description paragraph)
 This project is about building either a web page which will allow people with an interest in
 volunteering to view events as well as normal meetup times and that can recommend
@@ -6,7 +6,7 @@ events/groups based on that students schedule. The optimal goal will be to also 
 service to the volunteer groups who want to schedule events by allowing them to get
 recommendations on time based on students schedules.
 
-Main Goals:
+**Main Goals:**
 * Build a central calendar for volunteer events and meetup times for groups.
 * This is the most achievable of goals
 * Allow students to enter interests and get a list of recommended groups and events
@@ -22,7 +22,8 @@ schedules
 students, but optimally we would only use students with interests relevant to the
 group
 
-Description:
+**Description:**
+
 Last semester I had to do volunteer work for one of my classes. Naturally I waited until
 the last 3 weeks of class to do it. This would have been no problem expect for the fact that the
 group I was going to volunteer with missed their meetup twice in that time. This caused a
@@ -46,14 +47,14 @@ If we can get students who volunteer frequently to submit their interests for vo
 we could also optimize the recommendation to prioritize the timezones for which the people who
 are interested in the work are free.
 
-Community Partner:
+**Community Partner:**
 
 Currently I am working with Sean Rhiney (the guy who came to our class) who wants
 this to be applied to the xavier webpage. Sean has also recommended a few other community
 partners who might be of interest and I will get in contact with a few of the volunteer groups to
 test our app. I currently only have Muskie Tigers agreed to it though.
 
-Is it feasible:
+**Is it feasible:**
 
 This project has a more feasible set of goals listed above that should definitely be
 finished (I would be shocked if they are not) but has a hidden limitation in the form of what
